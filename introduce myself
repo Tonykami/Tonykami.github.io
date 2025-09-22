@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        header { text-align: center; margin-bottom: 40px; }
+        .hero { background: #f0f8ff; padding: 40px; border-radius: 10px; }
+        section { margin: 40px 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>欢迎访问我的主页</h1>
+        <p>我是陈子泓</p>
+    </header>
+    
+    <section class="hero">
+        <h2>关于我</h2>
+        <p>我在南京信息工程大学学习</p>
+    </section>
+</body>
+</html>
